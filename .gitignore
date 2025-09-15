@@ -1,0 +1,19 @@
+# Arquivo de segredos - NUNCA ENVIE PARA O GITHUB
+.env
+
+# Dependências do Node.js (pasta gigante e desnecessária)
+node_modules
+
+# Arquivos gerados pelo Hardhat durante a compilação
+cache
+artifacts
+typechain-types
+
+# Logs de erro e debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Relatórios de teste de cobertura de código
+coverage
+coverage.json
